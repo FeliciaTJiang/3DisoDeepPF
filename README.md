@@ -258,7 +258,7 @@ Thanks to all researchers who contributed to validation
 
 For questions, collaborations, or feedback:
 
-- 📧 **Email:** xinwang@cuhk.edu.hk, tjiang@surgery.cuhk.edu.hk, runhaozhao@nudt.edu.cn
+- 📧 **Email:** xinwang@cuhk.edu.hk, tjiang@surgery.cuhk.edu.hk, runhaozhao@hotmail.com
 - 📝 **GitHub Issues:** For more technical inquiries, you can also create a new issue in our [GitHub repository](https://github.com/FeliciaJiangBio/3DisoDeepPF/issues).
 
 🐛 [Report Issues](https://github.com/FeliciaJiangBio/3DisoDeepPF/issues) • ✨ [Request Features](https://github.com/FeliciaJiangBio/3DisoDeepPF/issues)
