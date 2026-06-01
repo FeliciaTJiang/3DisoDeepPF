@@ -57,32 +57,6 @@ Protein function prediction (PFP) is essential for mechanistic insight, disease 
 
 ---
 
-## 📊 Performance
-
-Evaluated on **CAFA-aligned benchmarks** and **breast cancer isoform atlas**:
-
-### Figure 1c | Protein-Centric Fmax Scores
-
-> Dot plots of protein-centric Fmax scores across five bootstrap iterations, summarized across all test proteins and all GO and Pfam terms.
-
-![Figure 1c: Fmax Comparison](images/fig1c_fmax_comparison.png)
-
-### Figure 1d | Function-Centric AUPR
-
-> Bar plots of function-centric AUPR across methods for GO-MF, GO-BP, GO-CC and Pfam.
-
-![Figure 1d: AUPR Comparison](images/fig1d_aupr_comparison.png)
-
-| Task | Metric | 3DisoDeepPF | Best Baseline |
-|------|--------|:------------:|:-------------:|
-| **GO-MF** | Fmax | ✅ Highest | DeepGOPlus |
-| **GO-BP** | Fmax | ✅ Highest | DeepFRI |
-| **GO-CC** | Fmax | ✅ Highest | FunFams |
-| **Pfam** | Fmax | ✅ Highest | BLAST |
-| **All Tasks** | AUPR | ✅ Best | Competitive |
-
----
-
 ## 🔬 Methodology Highlights
 
 ### Multi-Modal Graph Construction
@@ -127,20 +101,9 @@ Decompose predictions into:
 
 ### Figure 2 | Breast Cancer Isoform Landscape
 
-> **a, Two-dimensional embedding** of the breast cancer isoform similarity graph, colored by the 15 most frequent Pfam domains.
+> **Two-dimensional embedding** of the breast cancer isoform similarity graph, colored by the 15 most frequent Pfam domains.
 
 ![Figure 2a: Dataset Visualization](images/fig2a_dataset_visualization.png)
-
-> **b, c, Function-centric AUPR and protein-centric Fmax** for GO-MF, GO-BP, GO-CC and Pfam across methods.
-
-| AUPR Comparison | Fmax Comparison |
-|:---------------:|:---------------:|
-| ![Figure 2b: Isoform AUPR](images/fig2b_aupr_isoform.png) | ![Figure 2c: Isoform Fmax](images/fig2c_fmax_isoform.png) |
-
-| Dataset | Proteins | Description |
-|---------|----------|-------------|
-| **CAFA-Aligned Benchmark** | 76,804 | Swiss-Prot + PDB + AlphaFoldDB |
-| **3DisoGalaxy Atlas** | 46,411 | Breast cancer isoforms |
 
 ---
 
